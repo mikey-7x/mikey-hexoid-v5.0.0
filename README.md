@@ -75,14 +75,6 @@ chmod +x mhex_e.sh
 ./mhex_e.sh
 ```
 
-```bash
-# classic engine
-git clone https://github.com/mikey-7x/mikey-hexoid-v5.0.0.git
-cd mikey-hexoid-v5.0.0
-chmod +x mhex.sh
-./mhex.sh
-```
-
 The first run installs system packages, the FPGA tools (when `yosys` is missing), Arduino
 CLI, the board cores and a set of common libraries. It can take a long time and needs a
 working internet connection. When it finishes, the interactive menu opens.
